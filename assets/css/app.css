@@ -544,16 +544,16 @@ table.table { width: 100%; border-collapse: collapse; font-size: 13px; }
 .tab .sub { font-size: 11px; color: var(--gray-500); font-weight: 400; }
 
 .seg { display: inline-flex; background: var(--gray-100); border-radius: 8px; padding: 3px; gap: 2px; }
-.seg button {
+.seg button, .seg a {
     border: 0; background: none;
     padding: 6px 12px;
     border-radius: 6px;
     font-size: 12px; font-weight: 500;
     color: var(--gray-700);
 }
-.seg button.active { background: #fff; box-shadow: var(--shadow); color: var(--gray-900); }
-.seg button.active.red { color: var(--brand); }
-.seg button.active.green { color: var(--green-dark); }
+.seg button.active, .seg a.active { background: #fff; box-shadow: var(--shadow); color: var(--gray-900); }
+.seg .active.red { color: var(--brand); }
+.seg .active.green { color: var(--green-dark); }
 
 /* Banners */
 .banner {
