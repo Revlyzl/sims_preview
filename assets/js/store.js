@@ -190,5 +190,10 @@
         }
     };
 
+    // Bind methods so lookups can be passed around directly, e.g. ids.map(DB.deptName).
+    Object.keys(DB).forEach(function (k) {
+        if (typeof DB[k] === 'function') DB[k] = DB[k].bind(DB);
+    });
+
     window.DB = DB;
 })();
