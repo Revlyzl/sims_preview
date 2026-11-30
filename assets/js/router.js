@@ -233,7 +233,8 @@
             if (page === 404) page = notFound();
             if (page === 403) page = forbidden();
 
-            document.getElementById('nav').innerHTML = navHtml(role, match ? match.opts.nav : null);
+            var navKey = match ? (match.opts.navFromParam ? 'master/' + params[match.opts.navFromParam] : match.opts.nav) : null;
+            document.getElementById('nav').innerHTML = navHtml(role, navKey);
             document.getElementById('page-title').textContent = page.title || '';
             document.getElementById('page-subtitle').textContent = page.subtitle || '';
             document.title = 'K3 Inspect – ' + (page.title || 'Demo');
