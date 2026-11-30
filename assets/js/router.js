@@ -197,6 +197,9 @@
         /** Re-render the current route (after a data change). */
         refresh: function () { Router.render(true); },
 
+        /** Rebuild sidebar/topbar too (e.g. after the user's own name changes). */
+        reload: function () { shellUser = null; Router.render(true); },
+
         render: function (keepScroll) {
             var loc = parseHash();
             var user = Auth.user();
